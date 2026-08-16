@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Aanya Mehta — Dermatology Consultant | Demo Portfolio</title>
+<meta name="description" content="Fictional demo portfolio for a private dermatology practice — created to showcase premium medical website design.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ DEMO BANNER ============ -->
+<div class="demo-strip">
+  <span>DEMO PROFILE — Fictional doctor created to showcase portfolio design. Not a real medical practice.</span>
+</div>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a href="#home" class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">Dr. Aanya Mehta</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#experience">Experience</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">Patient Info</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-cta">
+      <a href="#contact" class="btn btn-outline btn-sm">Contact</a>
+      <a href="#appointment" class="btn btn-solid btn-sm">Book a Consultation</a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#experience">Experience</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#faq">Patient Info</a>
+    <a href="#contact">Contact</a>
+    <a href="#appointment" class="btn btn-solid mobile-nav-cta">Book a Consultation</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal-up">
+      <span class="badge">DEMO PROFILE — FICTIONAL DOCTOR</span>
+      <p class="eyebrow">Consultant Dermatologist · Chandigarh</p>
+      <h1 class="hero-title">
+        Thoughtful dermatology<br>
+        care, focused on<br>
+        <em>healthier skin.</em>
+      </h1>
+      <p class="hero-lead">
+        Dr. Aanya Mehta is a fictional dermatology consultant created for this demonstration —
+        offering a sample of the calm, personalised consultation experience a private
+        skin clinic can present online. Every detail on this page is illustrative.
+      </p>
+      <div class="hero-actions">
+        <a href="#appointment" class="btn btn-solid" data-demo-action="Book a Consultation">Book a Consultation</a>
+        <a href="#" class="btn btn-outline" data-demo-contact="whatsapp">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.1.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.4 0-.5C11 9.7 10.5 8.4 10.3 8c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.6 1.1 2.6.7 3.1.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.3-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+          WhatsApp
+        </a>
+        <a href="#about" class="btn btn-text">View Profile <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="hero-location">
+        <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        Sector 17, Chandigarh <span class="dot">·</span> Fictional demo location
+      </p>
+    </div>
+
+    <div class="hero-visual reveal-up" style="--delay:.15s">
+      <div class="frame-bracket" aria-hidden="true"></div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=1200&auto=format&fit=crop"
+             alt="Portrait-style stock photograph used to represent the fictional demo doctor profile"
+             data-fallback-label="Doctor Portrait"
+             loading="eager">
+      </div>
+      <div class="hero-float-card">
+        <p class="float-num">8+</p>
+        <p class="float-label">Years of<br>clinical experience<span class="demo-tag">demo data</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUICK CREDENTIALS ============ -->
+<section class="credentials">
+  <div class="wrap credentials-inner reveal-up">
+    <div class="cred">
+      <p class="cred-num">8+ Years</p>
+      <p class="cred-label">Clinical Experience</p>
+    </div>
+    <div class="cred-divider" aria-hidden="true"></div>
+    <div class="cred">
+      <p class="cred-num">MBBS</p>
+      <p class="cred-label">Medical Qualification</p>
+    </div>
+    <div class="cred-divider" aria-hidden="true"></div>
+    <div class="cred">
+      <p class="cred-num">MD</p>
+      <p class="cred-label">Dermatology</p>
+    </div>
+    <div class="cred-divider" aria-hidden="true"></div>
+    <div class="cred">
+      <p class="cred-num">20+</p>
+      <p class="cred-label">Conferences &amp; Workshops</p>
+    </div>
+  </div>
+  <p class="credentials-note wrap">All figures above are fictional, created for demonstration purposes only.</p>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-media reveal-up">
+      <div class="frame-bracket frame-bracket-sm" aria-hidden="true"></div>
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1000&auto=format&fit=crop"
+           alt="Stock photograph of a clinician reviewing patient notes, used as illustrative demo imagery"
+           data-fallback-label="Clinical Notes"
+           loading="lazy">
+    </div>
+    <div class="about-copy reveal-up" style="--delay:.1s">
+      <p class="eyebrow">About the Practice</p>
+      <h2 class="section-title">A considered approach to skin health</h2>
+      <p>
+        In this demo, Dr. Aanya Mehta is written as a Chandigarh-based dermatology consultant
+        who built her practice around unhurried, evidence-based consultations. The profile is
+        designed to show how a genuine clinical voice can come through in a premium web
+        presence — clear explanations, realistic expectations, and a calm first impression.
+      </p>
+      <div class="about-facts">
+        <div class="fact">
+          <h3>Education</h3>
+          <p>MBBS — Fictional Medical University<br>MD (Dermatology) — Fictional Medical Institute</p>
+        </div>
+        <div class="fact">
+          <h3>Areas of Interest</h3>
+          <p>Acne &amp; scarring, pigmentation, scalp health, and everyday general dermatology.</p>
+        </div>
+        <div class="fact">
+          <h3>Approach to Care</h3>
+          <p>Listening first, explaining clearly, and setting realistic, honest expectations for every consultation.</p>
+        </div>
+        <div class="fact">
+          <h3>Clinical Experience</h3>
+          <p>Eight years across hospital dermatology and independent practice (fictional demo timeline).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AREAS OF PRACTICE ============ -->
+<section class="practice">
+  <div class="wrap">
+    <div class="section-head reveal-up">
+      <p class="eyebrow">Areas of Practice</p>
+      <h2 class="section-title">Where the practice focuses</h2>
+    </div>
+    <div class="practice-grid">
+      <article class="practice-card reveal-up">
+        <span class="practice-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1.2"/><circle cx="15" cy="13" r="1"/><circle cx="11" cy="15" r="0.8"/></svg>
+        </span>
+        <h3>Acne &amp; Acne Scarring</h3>
+        <p>Structured, patience-first plans for active breakouts and the marks they leave behind.</p>
+      </article>
+      <article class="practice-card reveal-up">
+        <span class="practice-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10.6A5 5 0 0 1 12 6a5 5 0 0 1 7 4.4C19 16.4 12 21 12 21z"/></svg>
+        </span>
+        <h3>Skin Health</h3>
+        <p>Routine reviews and guidance for maintaining a resilient, well-functioning skin barrier.</p>
+      </article>
+      <article class="practice-card reveal-up">
+        <span class="practice-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3c-3 2-5 5-5 9a5 5 0 0 0 10 0c0-4-2-7-5-9z"/><path d="M12 12v9"/></svg>
+        </span>
+        <h3>Hair &amp; Scalp Concerns</h3>
+        <p>Assessment of hair thinning, shedding, and scalp irritation with clear next steps.</p>
+      </article>
+      <article class="practice-card reveal-up">
+        <span class="practice-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12a4 4 0 0 1 8 0"/></svg>
+        </span>
+        <h3>Pigmentation Concerns</h3>
+        <p>Evaluation of uneven tone, dark patches, and sun-related pigmentation changes.</p>
+      </article>
+      <article class="practice-card reveal-up">
+        <span class="practice-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3v18M4 8l8-5 8 5M4 16l8 5 8-5"/></svg>
+        </span>
+        <h3>General Dermatology</h3>
+        <p>Everyday skin concerns — rashes, allergies, and irritation — assessed and explained simply.</p>
+      </article>
+      <article class="practice-card reveal-up">
+        <span class="practice-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg>
+        </span>
+        <h3>Aesthetic Dermatology Consultations</h3>
+        <p>Honest, unrushed conversations about aesthetic options and whether they suit your skin.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE / TIMELINE ============ -->
+<section class="timeline-section" id="experience">
+  <div class="wrap">
+    <div class="section-head reveal-up">
+      <p class="eyebrow">Experience &amp; Qualifications</p>
+      <h2 class="section-title">A fictional career timeline</h2>
+      <p class="section-sub">Every institution and date below is invented for this demo.</p>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline-item reveal-up">
+        <span class="timeline-year">2014</span>
+        <div class="timeline-body">
+          <h3>MBBS — Fictional Medical University</h3>
+          <p>Completed undergraduate medical training, graduating with a foundation in general medicine.</p>
+        </div>
+      </li>
+      <li class="timeline-item reveal-up">
+        <span class="timeline-year">2018</span>
+        <div class="timeline-body">
+          <h3>MD (Dermatology) — Fictional Medical Institute</h3>
+          <p>Postgraduate specialisation in dermatology, venereology and leprosy.</p>
+        </div>
+      </li>
+      <li class="timeline-item reveal-up">
+        <span class="timeline-year">2018–2021</span>
+        <div class="timeline-body">
+          <h3>Clinical Dermatology Experience</h3>
+          <p>Hospital-based dermatology practice, managing a broad range of skin and hair concerns.</p>
+        </div>
+      </li>
+      <li class="timeline-item reveal-up">
+        <span class="timeline-year">2022–Present</span>
+        <div class="timeline-body">
+          <h3>Independent Dermatology Practice</h3>
+          <p>Founded Aanya Dermatology Studio, a fictional private consultation practice in Chandigarh.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head reveal-up">
+      <p class="eyebrow">Services</p>
+      <h2 class="section-title">Consultations offered</h2>
+    </div>
+    <div class="services-grid">
+
+      <article class="service-card reveal-up">
+        <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg></span>
+        <h3>Dermatology Consultation</h3>
+        <p>A general skin review — the starting point for most new patients.</p>
+        <a href="#appointment" class="btn btn-text btn-text-sm">Enquire <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card reveal-up">
+        <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></span>
+        <h3>Acne Consultation</h3>
+        <p>Assessment and a tailored plan for active acne or persistent breakouts.</p>
+        <a href="#appointment" class="btn btn-text btn-text-sm">Enquire <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card reveal-up">
+        <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-3 2-5 5-5 9a5 5 0 0 0 10 0c0-4-2-7-5-9z"/></svg></span>
+        <h3>Hair &amp; Scalp Consultation</h3>
+        <p>A closer look at thinning, shedding, or scalp discomfort.</p>
+        <a href="#appointment" class="btn btn-text btn-text-sm">Enquire <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card reveal-up">
+        <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h16M4 12a8 8 0 0 1 16 0M4 12a8 8 0 0 0 16 0"/></svg></span>
+        <h3>Skin Health Consultation</h3>
+        <p>A routine check-in to review your skin barrier and current routine.</p>
+        <a href="#appointment" class="btn btn-text btn-text-sm">Enquire <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card reveal-up">
+        <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12a4 4 0 0 1 8 0"/></svg></span>
+        <h3>Pigmentation Consultation</h3>
+        <p>Understanding the cause of uneven tone before discussing any next steps.</p>
+        <a href="#appointment" class="btn btn-text btn-text-sm">Enquire <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card reveal-up">
+        <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></span>
+        <h3>Aesthetic Consultation</h3>
+        <p>An honest conversation about aesthetic dermatology options and suitability.</p>
+        <a href="#appointment" class="btn btn-text btn-text-sm">Enquire <span aria-hidden="true">→</span></a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal-up">
+      <p class="eyebrow">Professional Gallery</p>
+      <h2 class="section-title">Inside the studio</h2>
+      <p class="section-sub">Illustrative clinic imagery only — no patient photography is shown.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gallery-item reveal-up g-tall">
+        <img src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?q=80&w=900&auto=format&fit=crop" alt="Stock photograph of a calm, minimal consultation room" data-fallback-label="Consultation Room" loading="lazy">
+        <figcaption>Consultation Room</figcaption>
+      </figure>
+      <figure class="gallery-item reveal-up">
+        <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464?q=80&w=900&auto=format&fit=crop" alt="Stock photograph of a modern clinic interior" data-fallback-label="Clinic Interior" loading="lazy">
+        <figcaption>Clinic Interior</figcaption>
+      </figure>
+      <figure class="gallery-item reveal-up">
+        <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?q=80&w=900&auto=format&fit=crop" alt="Stock photograph of dermatology workspace and equipment" data-fallback-label="Dermatology Workspace" loading="lazy">
+        <figcaption>Dermatology Workspace</figcaption>
+      </figure>
+      <figure class="gallery-item reveal-up g-tall">
+        <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?q=80&w=900&auto=format&fit=crop" alt="Stock photograph of a professional medical environment" data-fallback-label="Medical Environment" loading="lazy">
+        <figcaption>Professional Environment</figcaption>
+      </figure>
+      <figure class="gallery-item reveal-up">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=900&auto=format&fit=crop" alt="Stock photograph of a clinic waiting and reception area" data-fallback-label="Reception Area" loading="lazy">
+        <figcaption>Reception Area</figcaption>
+      </figure>
+      <figure class="gallery-item reveal-up">
+        <img src="https://images.unsplash.com/photo-1576091160438-3cdf3f5b5a1a?q=80&w=900&auto=format&fit=crop" alt="Stock photograph of dermatology consultation tools" data-fallback-label="Consultation Tools" loading="lazy">
+        <figcaption>Consultation Tools</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="achievements">
+  <div class="wrap">
+    <div class="section-head reveal-up">
+      <p class="eyebrow">Achievements &amp; Professional Activities</p>
+      <h2 class="section-title">Continuing education (fictional demo content)</h2>
+    </div>
+    <div class="achieve-grid">
+      <article class="achieve-card reveal-up">
+        <h3>National Dermatology Conference</h3>
+        <p class="achieve-meta">Fictional Event · 2023</p>
+        <p>Attended sessions on emerging approaches to pigmentation management.</p>
+      </article>
+      <article class="achieve-card reveal-up">
+        <h3>Advanced Skin Health Workshop</h3>
+        <p class="achieve-meta">Fictional Organisation · 2022</p>
+        <p>Hands-on workshop covering barrier repair and sensitive skin care.</p>
+      </article>
+      <article class="achieve-card reveal-up">
+        <h3>Research Interest: Scalp Disorders</h3>
+        <p class="achieve-meta">Ongoing · Fictional Demo</p>
+        <p>Continued reading and interest in early-stage hair and scalp conditions.</p>
+      </article>
+      <article class="achieve-card reveal-up">
+        <h3>Fictional Dermatology Society</h3>
+        <p class="achieve-meta">Professional Membership</p>
+        <p>Member of a fictional professional body created for this demonstration.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ / PATIENT INFO ============ -->
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div class="faq-intro reveal-up">
+      <p class="eyebrow">Patient Information</p>
+      <h2 class="section-title">Before your visit</h2>
+      <p class="section-sub">Fictional, illustrative answers — written to show how a real clinic FAQ could read.</p>
+    </div>
+    <div class="faq-list reveal-up" style="--delay:.1s">
+      <details class="faq-item" open>
+        <summary>How do I book a consultation?<span class="faq-chevron" aria-hidden="true">＋</span></summary>
+        <p>Use the "Book a Consultation" button on this page, or reach out by WhatsApp or call — in this demo, all three lead to the fictional contact details shown below.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What should I bring to my first appointment?<span class="faq-chevron" aria-hidden="true">＋</span></summary>
+        <p>A note of your current skincare routine, any medication you're taking, and a rough timeline of your concern helps the consultation run smoothly.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How long does a consultation take?<span class="faq-chevron" aria-hidden="true">＋</span></summary>
+        <p>A first consultation is typically thirty to forty-five minutes; follow-up visits are usually shorter.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Where is the clinic located?<span class="faq-chevron" aria-hidden="true">＋</span></summary>
+        <p>The fictional demo location for this page is Sector 17, Chandigarh — see the map placeholder in the contact section.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How can I contact the clinic?<span class="faq-chevron" aria-hidden="true">＋</span></summary>
+        <p>Phone, WhatsApp, email, and Instagram details are listed in the contact section below — all are fictional demo details.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal-up">
+      <p class="eyebrow">Clinic Information</p>
+      <h2 class="section-title">Aanya Dermatology Studio</h2>
+      <p class="section-sub">Sector 17, Chandigarh · Fictional demo address</p>
+
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label">Phone</span>
+          <a href="tel:+919876543210" data-demo-contact="call">+91 98765 43210</a>
+        </li>
+        <li>
+          <span class="contact-label">Email</span>
+          <a href="mailto:hello@demo-doctor.example" data-demo-contact="email">hello@demo-doctor.example</a>
+        </li>
+        <li>
+          <span class="contact-label">Instagram</span>
+          <a href="#" data-demo-contact="instagram">@dr.aanyamehta.demo</a>
+        </li>
+      </ul>
+
+      <div class="contact-actions">
+        <a href="tel:+919876543210" class="btn btn-solid" data-demo-contact="call">Call</a>
+        <a href="#" class="btn btn-outline" data-demo-contact="whatsapp">WhatsApp</a>
+        <a href="#" class="btn btn-outline" data-demo-contact="instagram">Instagram</a>
+        <a href="#" class="btn btn-outline" data-demo-contact="directions">Directions</a>
+      </div>
+    </div>
+
+    <div class="contact-map reveal-up" style="--delay:.1s">
+      <div class="map-placeholder">
+        <span class="map-pin" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        </span>
+        <p class="map-title">Demo Location</p>
+        <p class="map-sub">Sector 17, Chandigarh</p>
+        <p class="map-note">Illustrative placeholder — no real clinic is mapped here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPOINTMENT CTA ============ -->
+<section class="appointment" id="appointment">
+  <div class="wrap appointment-inner reveal-up">
+    <p class="eyebrow eyebrow-light">Appointments</p>
+    <h2 class="appointment-title">Ready to take the next step?</h2>
+    <p class="appointment-sub">
+      This is a demo page — clicking below will not create a real appointment.
+      It simply shows how a request would reach the fictional clinic contact details.
+    </p>
+    <div class="appointment-actions">
+      <a href="mailto:hello@demo-doctor.example?subject=%5BDEMO%5D%20Appointment%20Request&body=This%20is%20a%20demo%20appointment%20request.%20No%20real%20appointment%20will%20be%20created."
+         class="btn btn-solid btn-lg" data-demo-contact="email">Request an Appointment</a>
+      <a href="#" class="btn btn-outline-light btn-lg" data-demo-contact="whatsapp">WhatsApp the Clinic</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="footer-name">Dr. Aanya Mehta</p>
+      <p class="footer-cred">MBBS, MD (Dermatology)</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#experience">Experience</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="footer-social">
+      <a href="#" data-demo-contact="instagram" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <a href="#" data-demo-contact="whatsapp" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.1.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.4 0-.5C11 9.7 10.5 8.4 10.3 8c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.6 1.1 2.6.7 3.1.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.3-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+      </a>
+      <a href="mailto:hello@demo-doctor.example" aria-label="Email">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>Demo portfolio — fictional doctor and information created for demonstration purposes.</p>
+  </div>
+</footer>
+
+<!-- ============ MOBILE STICKY CTA ============ -->
+<div class="mobile-sticky" id="mobileSticky">
+  <a href="tel:+919876543210" data-demo-contact="call">
+    <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.6c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.2 2.2z"/></svg>
+    <span>Call</span>
+  </a>
+  <a href="#" data-demo-contact="whatsapp">
+    <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.1.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.4 0-.5C11 9.7 10.5 8.4 10.3 8c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.6 1.1 2.6.7 3.1.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.3-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+  <a href="#appointment">
+    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>
+    <span>Appointment</span>
+  </a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
